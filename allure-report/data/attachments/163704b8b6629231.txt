@@ -1,0 +1,17 @@
+[2026-02-25T18:05:49.459Z] [INFO] ━━━ START: TC_CUST_008: Role filter kaam karna chahiye ━━━
+[2026-02-25T18:05:49.461Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:05:49.461Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:05:49.462Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:05:51.978Z] [INFO] ✅ Login successful
+[2026-02-25T18:05:51.978Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:05:51.979Z] [INFO] TC_CUST_001 — Customer list page
+[2026-02-25T18:05:51.979Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Customer/List
+[2026-02-25T18:05:54.010Z] [INFO] TC_CUST_008 — Filter by role: Registered
+[2026-02-25T18:05:55.663Z] [INFO] ✅ TC_CUST_008 passed
+[2026-02-25T18:05:55.668Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:05:57.199Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:05:57.308Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:05:57.322Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:05:57.322Z] [INFO] ✅ PASSED:  TC_CUST_008: Role filter kaam karna chahiye (6.43s)
+[2026-02-25T18:05:57.322Z] [INFO] ━━━ END: TC_CUST_008: Role filter kaam karna chahiye ━━━
+

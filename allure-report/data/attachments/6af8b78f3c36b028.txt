@@ -1,0 +1,17 @@
+[2026-02-25T18:06:44.790Z] [INFO] ━━━ START: TC_PROD_002: Product name se search kaam karna chahiye ━━━
+[2026-02-25T18:06:44.792Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:44.792Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:44.793Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:47.410Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:47.410Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:47.411Z] [INFO] TC_PROD_001 — Product list page
+[2026-02-25T18:06:47.411Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Product/List
+[2026-02-25T18:06:49.516Z] [INFO] TC_PROD_002 — Search product: Apple
+[2026-02-25T18:06:51.362Z] [INFO] ✅ TC_PROD_002 passed
+[2026-02-25T18:06:51.365Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:52.816Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:52.831Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:52.903Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:52.903Z] [INFO] ✅ PASSED:  TC_PROD_002: Product name se search kaam karna chahiye (6.87s)
+[2026-02-25T18:06:52.903Z] [INFO] ━━━ END: TC_PROD_002: Product name se search kaam karna chahiye ━━━
+

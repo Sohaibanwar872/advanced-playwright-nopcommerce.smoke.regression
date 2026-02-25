@@ -1,0 +1,17 @@
+[2026-02-25T18:08:31.984Z] [INFO] ━━━ START: TC_PROD_007: Manufacturer filter kaam karna chahiye ━━━
+[2026-02-25T18:08:31.986Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:08:31.986Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:08:31.986Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:08:34.279Z] [INFO] ✅ Login successful
+[2026-02-25T18:08:34.279Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:08:34.280Z] [INFO] TC_PROD_001 — Product list page
+[2026-02-25T18:08:34.280Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Product/List
+[2026-02-25T18:08:36.260Z] [INFO] TC_PROD_007 — Filter by manufacturer: Apple
+[2026-02-25T18:08:38.002Z] [INFO] ✅ TC_PROD_007 passed
+[2026-02-25T18:08:38.006Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:08:39.385Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:08:39.481Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:08:39.496Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:08:39.496Z] [INFO] ✅ PASSED:  TC_PROD_007: Manufacturer filter kaam karna chahiye (6.22s)
+[2026-02-25T18:08:39.496Z] [INFO] ━━━ END: TC_PROD_007: Manufacturer filter kaam karna chahiye ━━━
+

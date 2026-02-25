@@ -1,0 +1,14 @@
+[2026-02-25T18:18:32.509Z] [INFO] ━━━ START: SMOKE_004: Orders list page load honi chahiye ━━━
+[2026-02-25T18:18:32.511Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:18:32.512Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:18:32.512Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:18:35.072Z] [INFO] ✅ Login successful
+[2026-02-25T18:18:35.072Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:18:36.824Z] [INFO] ✅ SMOKE_004 passed
+[2026-02-25T18:18:36.828Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:18:38.340Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:18:38.444Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:18:38.455Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:18:38.455Z] [INFO] ✅ PASSED:  SMOKE_004: Orders list page load honi chahiye (4.54s)
+[2026-02-25T18:18:38.455Z] [INFO] ━━━ END: SMOKE_004: Orders list page load honi chahiye ━━━
+

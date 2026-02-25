@@ -1,0 +1,15 @@
+[2026-02-25T18:07:06.929Z] [INFO] ━━━ START: TC_CUST_004: Email se search kaam karna chahiye ━━━
+[2026-02-25T18:07:06.931Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:06.931Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:06.932Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:09.799Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:09.800Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:09.800Z] [INFO] TC_CUST_001 — Customer list page
+[2026-02-25T18:07:09.800Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Customer/List
+[2026-02-25T18:07:11.917Z] [INFO] TC_CUST_004 — Search by email: john@example.com
+[2026-02-25T18:07:13.822Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:15.371Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:15.464Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:15.477Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:15.477Z] [INFO] ━━━ END: TC_CUST_004: Email se search kaam karna chahiye ━━━
+

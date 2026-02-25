@@ -1,0 +1,15 @@
+[2026-02-25T18:06:24.263Z] [INFO] ━━━ START: TC_ORD_004: Date range filter kaam karna chahiye ━━━
+[2026-02-25T18:06:24.264Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:24.264Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:24.264Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:26.237Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:26.237Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:26.237Z] [INFO] TC_ORD_001 — Orders list page
+[2026-02-25T18:06:26.237Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Order/List
+[2026-02-25T18:06:28.331Z] [INFO] TC_ORD_004 — Filter by date: 01/01/2024 to 31/12/2024
+[2026-02-25T18:06:28.617Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:30.020Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:30.098Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:30.109Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:30.110Z] [INFO] ━━━ END: TC_ORD_004: Date range filter kaam karna chahiye ━━━
+

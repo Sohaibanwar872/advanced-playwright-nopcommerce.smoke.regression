@@ -1,0 +1,9 @@
+[2026-02-25T18:06:28.468Z] [ERROR] Type failed: locator('#StartDate') | Error: locator.fill: Error: Malformed value
+Call log:
+  - waiting for locator('#StartDate')
+    - locator resolved to <input type="date" id="StartDate" name="StartDate" class="form-control"/>
+    - fill("01/01/2024")
+  - attempting fill action
+    - waiting for element to be visible, enabled and editable
+
+[2026-02-25T18:06:30.109Z] [ERROR] ❌ FAILED:  TC_ORD_004: Date range filter kaam karna chahiye (4.36s)

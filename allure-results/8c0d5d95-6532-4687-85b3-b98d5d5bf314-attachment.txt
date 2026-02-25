@@ -1,0 +1,14 @@
+[2026-02-25T18:07:27.971Z] [INFO] ━━━ START: TC_LOGIN_004: Empty email se validation error aani chahiye ━━━
+[2026-02-25T18:07:27.972Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:27.972Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:27.972Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:30.714Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:30.714Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:30.714Z] [INFO] TC_LOGIN_007 — Logging out
+[2026-02-25T18:07:32.690Z] [INFO] ✅ Logout successful
+[2026-02-25T18:07:38.800Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:40.541Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:40.618Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:40.625Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:40.626Z] [INFO] ━━━ END: TC_LOGIN_004: Empty email se validation error aani chahiye ━━━
+

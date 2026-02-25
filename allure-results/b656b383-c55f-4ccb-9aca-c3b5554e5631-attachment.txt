@@ -1,0 +1,14 @@
+[2026-02-25T18:07:30.384Z] [INFO] ━━━ START: TC_LOGIN_006: Dono fields empty se validation errors aane chahiye ━━━
+[2026-02-25T18:07:30.384Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:30.384Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:30.384Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:32.713Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:32.713Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:32.714Z] [INFO] TC_LOGIN_007 — Logging out
+[2026-02-25T18:07:35.111Z] [INFO] ✅ Logout successful
+[2026-02-25T18:07:41.122Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:42.693Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:42.735Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:42.760Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:42.760Z] [INFO] ━━━ END: TC_LOGIN_006: Dono fields empty se validation errors aane chahiye ━━━
+

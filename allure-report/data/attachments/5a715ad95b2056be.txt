@@ -1,0 +1,17 @@
+[2026-02-25T18:06:30.235Z] [INFO] ━━━ START: TC_ORD_005: Order detail page khulni chahiye ━━━
+[2026-02-25T18:06:30.237Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:30.238Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:30.238Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:32.405Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:32.405Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:32.406Z] [INFO] TC_ORD_001 — Orders list page
+[2026-02-25T18:06:32.406Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Order/List
+[2026-02-25T18:06:34.198Z] [INFO] TC_ORD_005 — Open first order
+[2026-02-25T18:06:34.864Z] [INFO] ✅ TC_ORD_005 passed
+[2026-02-25T18:06:34.868Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:36.305Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:36.380Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:36.387Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:36.387Z] [INFO] ✅ PASSED:  TC_ORD_005: Order detail page khulni chahiye (4.92s)
+[2026-02-25T18:06:36.387Z] [INFO] ━━━ END: TC_ORD_005: Order detail page khulni chahiye ━━━
+

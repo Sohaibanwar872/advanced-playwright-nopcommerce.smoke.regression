@@ -1,0 +1,12 @@
+[2026-02-25T18:08:06.604Z] [ERROR] Type failed: locator('#StartOrderId') | Error: expect(locator).toBeVisible() failed
+
+Locator: locator('#StartOrderId')
+Expected: visible
+Timeout: 10000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 10000ms
+  - waiting for locator('#StartOrderId')
+
+[2026-02-25T18:08:08.276Z] [ERROR] ❌ FAILED:  TC_ORD_002: Order ID se search kaam karna chahiye (14.84s)

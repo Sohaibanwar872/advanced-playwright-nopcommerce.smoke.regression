@@ -1,0 +1,41 @@
+playwright-complete/
+│
+├── .github/
+│   └── workflows/
+│       ├── smoke-tests.yml
+│       └── regression-tests.yml
+│
+├── fixtures/
+│   └── auth.fixture.ts
+│
+├── helpers/
+│   ├── logger.ts
+│   └── allure.helper.ts
+│
+├── page-objects/
+│   ├── base-page.ts
+│   ├── nop.login.page.ts
+│   ├── nop.customer.page.ts
+│   ├── nop.product.page.ts
+│   └── nop.order.page.ts
+│
+├── scripts/
+│   └── allure.serve.ts
+│
+├── test-data/
+│   └── users.ts
+│
+├── tests/
+│   ├── smoke/
+│   │   └── e2e.smoke.spec.ts
+│   └── regression/
+│       ├── e2e.login.spec.ts
+│       ├── e2e.customer.spec.ts
+│       ├── e2e.product.spec.ts
+│       └── e2e.order.spec.ts
+│
+├── .env
+├── .gitignore
+├── package.json
+├── tsconfig.json
+└── playwright.config.ts

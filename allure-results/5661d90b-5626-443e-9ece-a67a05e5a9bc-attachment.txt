@@ -1,0 +1,15 @@
+[2026-02-25T18:06:22.500Z] [INFO] ━━━ START: TC_ORD_003: Order status filter kaam karna chahiye ━━━
+[2026-02-25T18:06:22.500Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:22.500Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:22.501Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:24.923Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:24.923Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:24.924Z] [INFO] TC_ORD_001 — Orders list page
+[2026-02-25T18:06:24.924Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Order/List
+[2026-02-25T18:06:27.145Z] [INFO] TC_ORD_003 — Filter by status: Pending
+[2026-02-25T18:06:52.267Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:53.774Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:53.845Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:53.853Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:53.853Z] [INFO] ━━━ END: TC_ORD_003: Order status filter kaam karna chahiye ━━━
+

@@ -1,0 +1,17 @@
+[2026-02-25T18:07:09.873Z] [INFO] ━━━ START: TC_CUST_005: Non-existing customer par no data message aana chahiye ━━━
+[2026-02-25T18:07:09.873Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:09.873Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:09.873Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:11.933Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:11.934Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:11.934Z] [INFO] TC_CUST_001 — Customer list page
+[2026-02-25T18:07:11.934Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Customer/List
+[2026-02-25T18:07:14.025Z] [INFO] TC_CUST_002 — Search by first name: xyzabc999
+[2026-02-25T18:07:15.794Z] [INFO] ✅ TC_CUST_005 passed
+[2026-02-25T18:07:15.796Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:17.222Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:17.314Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:17.321Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:17.321Z] [INFO] ✅ PASSED:  TC_CUST_005: Non-existing customer par no data message aana chahiye (6.37s)
+[2026-02-25T18:07:17.321Z] [INFO] ━━━ END: TC_CUST_005: Non-existing customer par no data message aana chahiye ━━━
+

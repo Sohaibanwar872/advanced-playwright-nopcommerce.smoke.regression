@@ -1,0 +1,25 @@
+{
+  "name": "nopcommerce-playwright",
+  "version": "1.0.0",
+  "description": "NopCommerce E2E Test Framework — Playwright + Allure",
+  "scripts": {
+    "test:smoke": "npx playwright test tests/smoke/",
+    "test:regression": "npx playwright test tests/regression/",
+    "test:all": "npx playwright test",
+    "test:allure:smoke": "npx ts-node scripts/allure.serve.ts smoke",
+    "test:allure:regression": "npx ts-node scripts/allure.serve.ts regression",
+    "test:allure": "npx ts-node scripts/allure.serve.ts all",
+    "allure:open": "npx allure open allure-report --port 4040",
+    "allure:clean": "npx rimraf allure-results allure-report",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "allure-playwright": "^3.0.0",
+    "allure-commandline": "^2.29.0",
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "dotenv": "^16.4.5",
+    "rimraf": "^5.0.5"
+  }
+}

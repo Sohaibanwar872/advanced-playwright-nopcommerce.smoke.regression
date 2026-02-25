@@ -1,0 +1,18 @@
+[2026-02-25T18:07:47.223Z] [INFO] ━━━ START: TC_LOGIN_009: Remember me checkbox kaam karna chahiye ━━━
+[2026-02-25T18:07:47.225Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:47.226Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:47.226Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:50.059Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:50.060Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:50.060Z] [INFO] TC_LOGIN_007 — Logging out
+[2026-02-25T18:07:52.184Z] [INFO] ✅ Logout successful
+[2026-02-25T18:07:52.184Z] [INFO] TC_LOGIN_009 — Login with Remember Me
+[2026-02-25T18:07:52.184Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:54.425Z] [INFO] ✅ TC_LOGIN_009 passed
+[2026-02-25T18:07:54.429Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:56.009Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:56.065Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:56.087Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:56.087Z] [INFO] ✅ PASSED:  TC_LOGIN_009: Remember me checkbox kaam karna chahiye (7.46s)
+[2026-02-25T18:07:56.087Z] [INFO] ━━━ END: TC_LOGIN_009: Remember me checkbox kaam karna chahiye ━━━
+

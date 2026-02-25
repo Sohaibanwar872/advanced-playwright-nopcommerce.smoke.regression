@@ -1,0 +1,17 @@
+[2026-02-25T18:06:51.950Z] [INFO] ━━━ START: TC_PROD_004: Product edit page khulni chahiye ━━━
+[2026-02-25T18:06:51.952Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:51.952Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:51.952Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:54.542Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:54.542Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:54.543Z] [INFO] TC_PROD_001 — Product list page
+[2026-02-25T18:06:54.543Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Product/List
+[2026-02-25T18:06:56.815Z] [INFO] TC_PROD_004 — Open first product
+[2026-02-25T18:06:57.932Z] [INFO] ✅ TC_PROD_004 passed
+[2026-02-25T18:06:57.936Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:59.642Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:59.711Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:59.721Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:59.721Z] [INFO] ✅ PASSED:  TC_PROD_004: Product edit page khulni chahiye (6.24s)
+[2026-02-25T18:06:59.721Z] [INFO] ━━━ END: TC_PROD_004: Product edit page khulni chahiye ━━━
+

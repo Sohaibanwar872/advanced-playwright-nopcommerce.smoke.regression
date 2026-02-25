@@ -1,0 +1,15 @@
+[2026-02-25T18:06:04.157Z] [INFO] ━━━ START: TC_LOGIN_008: Logout ke baad session clear hona chahiye ━━━
+[2026-02-25T18:06:04.157Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:04.157Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:04.157Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:06.554Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:06.554Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:06.554Z] [INFO] TC_LOGIN_007 — Logging out
+[2026-02-25T18:06:08.952Z] [INFO] ✅ Logout successful
+[2026-02-25T18:06:09.837Z] [INFO] ✅ TC_LOGIN_008 passed
+[2026-02-25T18:06:09.838Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:09.871Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:09.884Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:09.885Z] [INFO] ✅ PASSED:  TC_LOGIN_008: Logout ke baad session clear hona chahiye (5.84s)
+[2026-02-25T18:06:09.885Z] [INFO] ━━━ END: TC_LOGIN_008: Logout ke baad session clear hona chahiye ━━━
+

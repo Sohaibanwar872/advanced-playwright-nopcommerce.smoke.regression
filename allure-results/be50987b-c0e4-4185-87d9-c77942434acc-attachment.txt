@@ -1,0 +1,17 @@
+[2026-02-25T18:08:26.208Z] [INFO] ━━━ START: TC_PROD_003: Non-existing product par no data message aana chahiye ━━━
+[2026-02-25T18:08:26.210Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:08:26.211Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:08:26.211Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:08:29.027Z] [INFO] ✅ Login successful
+[2026-02-25T18:08:29.027Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:08:29.028Z] [INFO] TC_PROD_001 — Product list page
+[2026-02-25T18:08:29.028Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Product/List
+[2026-02-25T18:08:30.863Z] [INFO] TC_PROD_002 — Search product: xyznotexist
+[2026-02-25T18:08:32.668Z] [INFO] ✅ TC_PROD_003 passed
+[2026-02-25T18:08:32.670Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:08:34.139Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:08:34.268Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:08:34.284Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:08:34.284Z] [INFO] ✅ PASSED:  TC_PROD_003: Non-existing product par no data message aana chahiye (6.89s)
+[2026-02-25T18:08:34.285Z] [INFO] ━━━ END: TC_PROD_003: Non-existing product par no data message aana chahiye ━━━
+

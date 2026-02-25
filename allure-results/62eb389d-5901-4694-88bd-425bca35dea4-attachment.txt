@@ -1,0 +1,15 @@
+[2026-02-25T18:05:53.306Z] [INFO] ━━━ START: TC_LOGIN_003: Invalid password se login nahi hona chahiye ━━━
+[2026-02-25T18:05:53.306Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:05:53.306Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:05:53.306Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:05:55.650Z] [INFO] ✅ Login successful
+[2026-02-25T18:05:55.650Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:05:55.651Z] [INFO] TC_LOGIN_007 — Logging out
+[2026-02-25T18:05:57.946Z] [INFO] ✅ Logout successful
+[2026-02-25T18:05:58.670Z] [INFO] ✅ TC_LOGIN_003 passed
+[2026-02-25T18:05:58.672Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:05:58.691Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:05:58.699Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:05:58.699Z] [INFO] ✅ PASSED:  TC_LOGIN_003: Invalid password se login nahi hona chahiye (5.66s)
+[2026-02-25T18:05:58.699Z] [INFO] ━━━ END: TC_LOGIN_003: Invalid password se login nahi hona chahiye ━━━
+

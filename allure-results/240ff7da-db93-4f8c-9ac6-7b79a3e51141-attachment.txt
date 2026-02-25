@@ -1,0 +1,13 @@
+[2026-02-25T18:18:22.831Z] [INFO] ━━━ START: SMOKE_005: Logout kaam karna chahiye ━━━
+[2026-02-25T18:18:22.832Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:18:22.832Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:18:22.832Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:18:24.810Z] [INFO] ✅ Login successful
+[2026-02-25T18:18:24.811Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:18:26.718Z] [INFO] ✅ SMOKE_005 passed
+[2026-02-25T18:18:26.719Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:18:26.735Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:18:26.744Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:18:26.744Z] [INFO] ✅ PASSED:  SMOKE_005: Logout kaam karna chahiye (4.01s)
+[2026-02-25T18:18:26.744Z] [INFO] ━━━ END: SMOKE_005: Logout kaam karna chahiye ━━━
+

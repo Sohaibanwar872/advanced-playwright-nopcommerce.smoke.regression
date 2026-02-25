@@ -1,0 +1,17 @@
+[2026-02-25T18:07:14.524Z] [INFO] ━━━ START: TC_CUST_006: Customer edit page khulni chahiye ━━━
+[2026-02-25T18:07:14.524Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:07:14.524Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:07:14.524Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:07:16.897Z] [INFO] ✅ Login successful
+[2026-02-25T18:07:16.897Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:07:16.898Z] [INFO] TC_CUST_001 — Customer list page
+[2026-02-25T18:07:16.898Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Customer/List
+[2026-02-25T18:07:19.265Z] [INFO] TC_CUST_006 — Open first customer
+[2026-02-25T18:07:20.141Z] [INFO] ✅ TC_CUST_006 passed
+[2026-02-25T18:07:20.143Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:07:21.547Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:07:21.645Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:07:21.656Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:07:21.657Z] [INFO] ✅ PASSED:  TC_CUST_006: Customer edit page khulni chahiye (5.86s)
+[2026-02-25T18:07:21.657Z] [INFO] ━━━ END: TC_CUST_006: Customer edit page khulni chahiye ━━━
+

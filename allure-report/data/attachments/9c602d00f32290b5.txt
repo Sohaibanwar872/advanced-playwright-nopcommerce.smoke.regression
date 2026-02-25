@@ -1,0 +1,15 @@
+[2026-02-25T18:06:22.433Z] [INFO] ━━━ START: TC_ORD_002: Order ID se search kaam karna chahiye ━━━
+[2026-02-25T18:06:22.435Z] [INFO] FIXTURE: Login shuru...
+[2026-02-25T18:06:22.435Z] [INFO] TC_LOGIN_001 — Logging in as: admin@yourstore.com
+[2026-02-25T18:06:22.435Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/login
+[2026-02-25T18:06:24.828Z] [INFO] ✅ Login successful
+[2026-02-25T18:06:24.830Z] [INFO] FIXTURE: Login done — test shuru
+[2026-02-25T18:06:24.832Z] [INFO] TC_ORD_001 — Orders list page
+[2026-02-25T18:06:24.833Z] [INFO] Navigating to: https://admin-demo.nopcommerce.com/Admin/Order/List
+[2026-02-25T18:06:27.021Z] [INFO] TC_ORD_002 — Search order #1
+[2026-02-25T18:06:37.201Z] [INFO] TEARDOWN: Shuru ho raha hai...
+[2026-02-25T18:06:38.612Z] [INFO] TEARDOWN ✅ Logout complete
+[2026-02-25T18:06:38.692Z] [INFO] TEARDOWN ✅ Storage cleared
+[2026-02-25T18:06:38.706Z] [INFO] TEARDOWN ✅ Cookies cleared
+[2026-02-25T18:06:38.706Z] [INFO] ━━━ END: TC_ORD_002: Order ID se search kaam karna chahiye ━━━
+
